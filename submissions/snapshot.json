@@ -3,22 +3,26 @@
   "content_id": "forward-deployed-engineer",
   "content_version": "1.0.2",
   "course_commit": "29e4edfff31eb82f9ea7b401ebed80162f718635",
-  "generated_at": "2026-12-29T10:28:09Z",
+  "generated_at": "2026-12-29T10:29:47Z",
   "installation_id": "9dd630d4-e67a-4da6-9848-769245aae4c1",
   "integrity_flags": [],
-  "log_head_hash": "79f8cb852205d9016d627bb19c5af1addf4c88279fbf9091de5fad8407f0c9d4",
-  "log_head_seq": 10,
-  "previous_commit": "79d4d7dff0306cb669d7a3054e9116cf87a9184c",
-  "previous_snapshot_hash": "2f6a5565b1a8262edb4c5775a33c35300540637b432a982f3fa831db267493d0",
+  "log_head_hash": "05a381a4d95259d39f577ac63ce63f6d37b0965e41f4297cac0528d4ca44bc44",
+  "log_head_seq": 11,
+  "previous_commit": "7b2a7acb67a58ed618edd458fc78a764bad1ca46",
+  "previous_snapshot_hash": "2ccbb2533cd3ec3e67521f6d1ef323d41af76a3bab305338ca410276879db2b8",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "502ec328-e5e9-4f4e-aebb-ec536c1ef8bc",
+  "snapshot_id": "1b519c10-7a62-4694-93d0-035291d369c3",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
       {
         "earned_at": "2026-12-29T10:05:42Z",
         "id": "first_steps"
+      },
+      {
+        "earned_at": "2026-12-29T10:29:43Z",
+        "id": "independent_thinker"
       }
     ],
     "modules": [
@@ -149,12 +153,15 @@
           },
           {
             "activity_id": "d1-two-hostels",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 3,
+              "score": 3
+            },
+            "passed": true
           }
         ],
-        "activities_passed": 9,
+        "activities_passed": 10,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "d01-first-program"
@@ -2966,13 +2973,14 @@
         "module_id": "d27-final-project"
       }
     ],
-    "xp_total": 45
+    "xp_total": 50
   },
   "work_files": [
     "work/d01-first-program/d1-daily-report.py.age",
     "work/d01-first-program/d1-fix-join.py.age",
     "work/d01-first-program/d1-fix-quotes.py.age",
     "work/d01-first-program/d1-print-heading.py.age",
-    "work/d01-first-program/d1-room-cost.py.age"
+    "work/d01-first-program/d1-room-cost.py.age",
+    "work/d01-first-program/d1-two-hostels.py.age"
   ]
 }
